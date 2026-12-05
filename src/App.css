@@ -855,4 +855,69 @@ h2 em {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
+}/* Hero con foto de fondo */
+.hero {
+  min-height: 640px;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(rgb(15 29 18 / 50%), rgb(15 29 18 / 58%)),
+    url('/fondo-argan.jpg') center / cover no-repeat;
+}
+
+.hero-visual {
+  display: none;
+}
+
+.hero-copy {
+  align-items: center;
+  max-width: 720px;
+  padding: 0;
+}
+
+.hero .eyebrow,
+.hero-note,
+.hero-index {
+  color: #e9eddc;
+}
+
+.hero .eyebrow > span {
+  background: #e6c373;
+}
+
+.hero h1 {
+  color: #fff;
+  text-shadow: 0 2px 14px rgb(0 0 0 / 40%);
+}
+
+.hero h1 em {
+  color: #e6c373;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: #f3f4ea;
+  font-size: 15px;
+}
+
+.hero .button--dark {
+  color: var(--green);
+  background: var(--cream);
+}
+
+.hero .button--dark:hover {
+  background: #fff;
+}
+
+.hero-note {
+  justify-content: center;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: 560px;
+    padding: 70px 7% 60px;
+  }
 }
