@@ -72,38 +72,24 @@ function App() {
       </header>
 
       <main>
-        <section className="hero" id="accueil">
+               <section className="hero" id="accueil">
           <div className="hero-copy">
-            <p className="eyebrow"><span /> Bien manger, naturellement</p>
-            <h1>La nature a<br />tant de <em>bon.</em></h1>
+            <p className="eyebrow"><span /> Huile d’argan 100 % naturelle du Maroc</p>
+            <h1>Bio Nature <em>Argan</em></h1>
             <p className="hero-description">
               Notre huile d’argan 100 % naturelle prend soin de votre beauté et de votre santé, avec des bienfaits pour la peau, les cheveux et le bien-être général.
             </p>
             <a className="button button--dark" href="#selection">
-              Explorer la sélection <ArrowIcon />
+              Découvrir nos produits <ArrowIcon />
             </a>
             <div className="hero-note">
               <span className="note-sparkle">✳</span>
               <span>Du bon, du beau, du naturel.</span>
             </div>
           </div>
-          <div className="hero-visual">
-            <img
-              src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1500&q=90"
-              alt="Légumes frais et colorés sur un étal de marché"
-            />
-            <div className="image-caption">
-              <span className="caption-dot" />
-              <span>La fraîcheur au naturel</span>
-            </div>
-            <div className="round-stamp" aria-label="Le goût des bonnes choses">
-              <span>LE GOÛT DES</span>
-              <strong>bonnes<br />choses</strong>
-              <span>DEPUIS TOUJOURS</span>
-            </div>
-          </div>
           <span className="hero-index">01 — 03</span>
         </section>
+
 
         <section className="values" aria-label="Nos valeurs">
           <div className="value-item">
