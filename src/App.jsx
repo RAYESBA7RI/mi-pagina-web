@@ -72,7 +72,7 @@ function App() {
       </header>
 
       <main>
-               <section className="hero" id="accueil">
+               <section className="fondo-argan.jpg" id="accueil">
           <div className="hero-copy">
             <p className="eyebrow"><span /> Huile d’argan 100 % naturelle du Maroc</p>
             <h1>Bio Nature <em>Argan</em></h1>
